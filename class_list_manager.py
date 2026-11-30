@@ -36,8 +36,8 @@ def main():
      # Each student calls her function here, for example:
     # print("Number of names:", count_names(names))
 
-    print("sorted names:",sort_names(names))
     print("Number of names:", count_names(names))
+    print("sorted names:",sort_names(names))
     print("Is Reem in the list?", search_name(names, "Reem"))
     print("Uppercase names:", to_upper(names))
  
