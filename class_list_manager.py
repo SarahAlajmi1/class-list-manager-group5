@@ -5,7 +5,7 @@ names = ["Sara", "Noura", "Lama", "Reem", "Amal", "Lama"]
  
  
 # ===== Each student adds her function BELOW this line =====
-# Sarah Alajmi
+# Written by: Sarah Alajmi (task 1)
 def count_names(names):
     count = 0                     
     for name in names:              
@@ -33,9 +33,10 @@ def to_upper(names):
 def main():
     print("Welcome to the Class List Manager!")
     print("Class list:", names)
-    print("sorted names:",sort_names(names))
-    # Each student calls her function here, for example:
+     # Each student calls her function here, for example:
     # print("Number of names:", count_names(names))
+
+    print("sorted names:",sort_names(names))
     print("Number of names:", count_names(names))
     print("Is Reem in the list?", search_name(names, "Reem"))
     print("Uppercase names:", to_upper(names))
