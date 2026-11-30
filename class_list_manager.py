@@ -5,7 +5,12 @@ names = ["Sara", "Noura", "Lama", "Reem", "Amal", "Lama"]
  
  
 # ===== Each student adds her function BELOW this line =====
- 
+# Sarah Alajmi
+def count_names(names):
+    count = 0                     
+    for name in names:              
+        count = count + 1
+    return count 
  
  
 
@@ -15,6 +20,7 @@ def main():
     print("Class list:", names)
     # Each student calls her function here, for example:
     # print("Number of names:", count_names(names))
+    print("Number of names:", count_names(names))
  
  
 main()
