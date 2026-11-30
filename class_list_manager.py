@@ -13,14 +13,14 @@ def count_names(names):
     return count 
 
 # Written by: Atheer Sultan  (task 2)
-def search_name(names, name):
+ def search_name(names, name):
     for n in names:                 # loop: check every name in the list
         if n == name:               # if: the name was found
             return True
     return False
  
 # written by : Aljawharah bin yaeesh (task 3)
- def sort_names(names):
+  def sort_names(names):
      return sorted(names,key=str.lower)
 
 # Written by: Rahaf (task 6)
