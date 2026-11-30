@@ -22,7 +22,14 @@ def search_name(names, name):
 # written by : Aljawharah bin yaeesh (task 3)
  def sort_names(names):
      return sorted(names,key=str.lower)
-  
+
+# Written by: Rahaf (task 6)
+def to_upper(names):
+    result = []
+    for name in names:
+        result.append(name.upper())
+    return result
+ 
 def main():
     print("Welcome to the Class List Manager!")
     print("Class list:", names)
@@ -31,6 +38,6 @@ def main():
     # print("Number of names:", count_names(names))
     print("Number of names:", count_names(names))
     print("Is Reem in the list?", search_name(names, "Reem"))
-
+    print("Uppercase names:", to_upper(names))
  
 main()
