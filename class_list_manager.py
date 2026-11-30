@@ -19,11 +19,14 @@ def search_name(names, name):
             return True
     return False
  
-
- 
+# written by : Aljawharah bin yaeesh (task 3)
+ def sort_names(names):
+     return sorted(names,key=str.lower)
+  
 def main():
     print("Welcome to the Class List Manager!")
     print("Class list:", names)
+    print("sorted names:",sort_names(names))
     # Each student calls her function here, for example:
     # print("Number of names:", count_names(names))
     print("Number of names:", count_names(names))
