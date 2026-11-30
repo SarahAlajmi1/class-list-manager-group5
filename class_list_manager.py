@@ -11,7 +11,13 @@ def count_names(names):
     for name in names:              
         count = count + 1
     return count 
- 
+
+# Written by: Atheer Sultan  (task 2)
+def search_name(names, name):
+    for n in names:                 # loop: check every name in the list
+        if n == name:               # if: the name was found
+            return True
+    return False
  
 
  
@@ -21,6 +27,7 @@ def main():
     # Each student calls her function here, for example:
     # print("Number of names:", count_names(names))
     print("Number of names:", count_names(names))
- 
+    print("Is Reem in the list?", search_name(names, "Reem"))
+
  
 main()
