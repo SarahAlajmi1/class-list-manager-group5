@@ -37,8 +37,8 @@ def main():
     # print("Number of names:", count_names(names))
 
     print("Number of names:", count_names(names))
-    print("sorted names:",sort_names(names))
     print("Is Reem in the list?", search_name(names, "Reem"))
+    print("sorted names:",sort_names(names))
     print("Uppercase names:", to_upper(names))
  
 main()
